@@ -1,0 +1,20 @@
+name = "wr-pages-all"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wr-pa-db"
+migrations_dir = "migrations"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = ""
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "wr-pa-files"
+
+[[secrets_store_secrets]]
+binding = "API_TOKEN"
+secret_name = "WR_PA_TOKEN"
+store_id = "account"
